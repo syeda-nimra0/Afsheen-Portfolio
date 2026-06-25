@@ -1,0 +1,170 @@
+/* ============================================
+   DESIGN TOKENS — Afsheen Khan Portfolio
+   Palette: warm blush → copper → deep olive
+   ============================================ */
+
+:root {
+  /* --- Color theme (from brief) --- */
+  --blush: #f9d8cf;
+  --blush-soft: #ebc6b8;
+  --dusty: #dcb19f;
+  --copper: #a07351;
+  --olive: #6c562d;
+
+  /* derived surfaces */
+  --bg-base: #fbf3ef;
+  --bg-warm: #f4e6e0;
+  --bg-deep: #2c2017;
+  --ink: #3a2c1f;
+  --ink-soft: #6e5b48;
+  --line: rgba(108, 86, 45, 0.18);
+  --cream: #fffaf6;
+
+  /* --- Typography --- */
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Lato", sans-serif;
+  --font-menu: "Montserrat", sans-serif;
+
+  /* --- Type scale --- */
+  --fs-hero: clamp(3.2rem, 8vw, 7.5rem);
+  --fs-h1: clamp(2.4rem, 5vw, 4.4rem);
+  --fs-h2: clamp(2rem, 4vw, 3.2rem);
+  --fs-h3: clamp(1.4rem, 2.4vw, 1.9rem);
+  --fs-lead: clamp(1.1rem, 1.6vw, 1.35rem);
+  --fs-body: 1rem;
+  --fs-small: 0.85rem;
+  --fs-eyebrow: 0.78rem;
+
+  /* --- Spacing --- */
+  --space-section: clamp(5rem, 12vw, 10rem);
+  --space-xl: 4rem;
+  --space-lg: 2.5rem;
+  --space-md: 1.5rem;
+  --space-sm: 0.85rem;
+
+  /* --- Layout --- */
+  --container-max: 1320px;
+  --edge: clamp(1.5rem, 5vw, 5rem);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+
+  /* --- Motion --- */
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.16, 0.84, 0.44, 1);
+  --dur-fast: 0.35s;
+  --dur-mid: 0.7s;
+  --dur-slow: 1.2s;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-base);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+::selection {
+  background: var(--copper);
+  color: var(--cream);
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 3px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--edge);
+}
+
+.eyebrow {
+  font-family: var(--font-menu);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--copper);
+  font-weight: 600;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.section-pad {
+  padding-block: var(--space-section);
+  position: relative;
+}

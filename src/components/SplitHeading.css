@@ -1,0 +1,19 @@
+.split-heading {
+  display: block;
+}
+
+.split-space {
+  display: inline;
+}
+
+.split-unit-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+}
+
+.split-unit {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+}

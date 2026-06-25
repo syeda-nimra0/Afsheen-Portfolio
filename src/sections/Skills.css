@@ -1,0 +1,18 @@
+.skills {
+  background: var(--bg-warm);
+}
+
+.skills__heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  color: var(--ink);
+  margin: var(--space-md) 0 var(--space-xl);
+  max-width: 600px;
+}
+
+.skills__loop-wrap {
+  margin-top: var(--space-xl);
+  border-top: 1px solid var(--line);
+  padding-top: var(--space-lg);
+}

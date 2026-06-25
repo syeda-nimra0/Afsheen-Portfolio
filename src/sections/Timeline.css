@@ -1,0 +1,115 @@
+.timeline {
+  background: var(--bg-base);
+}
+
+.timeline__heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  color: var(--ink);
+  margin: var(--space-md) 0 var(--space-xl);
+  max-width: 600px;
+}
+
+.timeline__track {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding-left: 2.6rem;
+}
+
+.timeline__rail {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 1.05rem;
+  width: 1px;
+  background: var(--line);
+}
+
+.timeline__row {
+  position: relative;
+  display: flex;
+  gap: 1.4rem;
+  align-items: flex-start;
+}
+
+.timeline__node {
+  position: absolute;
+  left: -2.6rem;
+  top: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 1px solid var(--copper);
+  color: var(--copper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.timeline__content {
+  flex: 1;
+}
+
+.timeline__top-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.timeline__period {
+  font-family: var(--font-menu);
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--copper);
+}
+
+.timeline__status {
+  font-family: var(--font-menu);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+
+.timeline__status--ongoing {
+  color: var(--olive);
+  border-color: var(--copper);
+  background: var(--blush);
+}
+
+.timeline__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0.35rem 0 0.2rem;
+}
+
+.timeline__org {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 600px) {
+  .timeline__track {
+    padding-left: 2.2rem;
+  }
+  .timeline__node {
+    left: -2.2rem;
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+}

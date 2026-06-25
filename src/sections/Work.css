@@ -1,0 +1,140 @@
+.work {
+  background: var(--bg-base);
+}
+
+.work__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: var(--space-xl);
+}
+
+.work__heading-wrap {
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.work__heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  color: var(--ink);
+  width: 100%;
+  margin-top: var(--space-md);
+  max-width: 560px;
+}
+
+.work__intro-note {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  max-width: 240px;
+}
+
+.work__feature {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  min-width: 0;
+}
+
+.work__media,
+.work__details {
+  min-width: 0;
+}
+
+.work__media-back {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--olive);
+  color: var(--blush);
+  font-family: var(--font-menu);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.work__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.work__index {
+  font-family: var(--font-menu);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--copper);
+}
+
+.work__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
+.work__desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  max-width: 46ch;
+  margin-bottom: 1.2rem;
+}
+
+.work__stack {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: var(--space-lg);
+}
+
+.work__stack li {
+  font-family: var(--font-menu);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--olive);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+}
+
+.work__links {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.work__link--ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-menu);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.work__link--ghost:hover {
+  color: var(--copper);
+  border-color: var(--copper);
+}
+
+@media (max-width: 900px) {
+  .work__feature {
+    grid-template-columns: 1fr;
+  }
+}

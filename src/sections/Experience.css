@@ -1,0 +1,125 @@
+.experience {
+  background: var(--bg-warm);
+}
+
+.experience__heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  color: var(--ink);
+  margin: var(--space-md) 0 var(--space-xl);
+  max-width: 600px;
+}
+
+.experience__card {
+  padding: clamp(1.8rem, 4vw, 3rem);
+}
+
+.experience__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: var(--space-md);
+}
+
+.experience__role-wrap {
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.experience__role {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.experience__company {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--copper);
+  margin-top: 0.2rem;
+}
+
+.experience__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+  text-align: right;
+}
+
+.experience__date {
+  font-family: var(--font-menu);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.experience__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-menu);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+
+.experience__desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: var(--space-lg);
+  max-width: 60ch;
+}
+
+.experience__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: var(--space-lg);
+}
+
+.experience__tag {
+  font-family: var(--font-menu);
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--olive);
+  background: var(--blush);
+}
+
+.experience__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-menu);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.experience__link:hover {
+  color: var(--copper);
+  border-color: var(--copper);
+}
+
+@media (max-width: 640px) {
+  .experience__meta {
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+}

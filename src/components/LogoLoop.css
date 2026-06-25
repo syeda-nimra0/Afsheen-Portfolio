@@ -1,0 +1,78 @@
+.logo-loop {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-block: var(--space-md);
+}
+
+.logo-loop__track {
+  display: flex;
+  gap: clamp(2.2rem, 4vw, 4rem);
+  width: max-content;
+  animation: logo-scroll linear infinite;
+}
+
+.logo-loop:hover .logo-loop__track {
+  animation-play-state: paused;
+}
+
+@keyframes logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.logo-loop__item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+  color: var(--ink-soft);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo-loop__item:hover {
+  color: var(--copper);
+  transform: translateY(-2px);
+}
+
+.logo-loop__icon {
+  font-size: 1.6rem;
+  display: flex;
+}
+
+.logo-loop__label {
+  font-family: var(--font-menu);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.logo-loop__fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: clamp(2rem, 8vw, 7rem);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logo-loop__fade--left {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-base), transparent);
+}
+
+.logo-loop__fade--right {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-base), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-loop__track {
+    animation: none;
+  }
+}
